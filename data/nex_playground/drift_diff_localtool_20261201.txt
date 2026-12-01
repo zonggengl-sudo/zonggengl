@@ -1,0 +1,23 @@
+# Nex Playground 独立站本地差分 2026-12-01 23:09
+OLD: site_pages_20261128_prev.json  (90 页)
+NEW: site_pages.json  (90 页)
+
+新增页: 0   删除页: 0   内容变更页: 2
+
+## 内容变更（按字符数变化绝对值降序）
+
+### nexplayground.com/games  [游戏] Nex Playground Games | 60+ Active Family Games
+字符数: 11294 -> 11543  (+249)
+  [insert]
+    + [H3] Servin’ Up Some Manners
+    + A new ball kid is on the court, and he only has one request: say please and thank you. Meet Chip McBaldwin in the newest update.
+    + [H3] A Legendary Holiday
+    + Kick off the holiday season with a special mini-update in Starri.
+
+### nexplayground.com/play-pass  [Play Pass订阅] Nex Playground Play Pass Subscription | 60+ Active Games
+字符数: 17465 -> 17714  (+249)
+  [insert]
+    + [H3] Servin’ Up Some Manners
+    + A new ball kid is on the court, and he only has one request: say please and thank you. Meet Chip McBaldwin in the newest update.
+    + [H3] A Legendary Holiday
+    + Kick off the holiday season with a special mini-update in Starri.

@@ -1,0 +1,12 @@
+本地快照差分 11-28 -> 12-01
+新增 0 / 删除 0 / 变更 2
+实质改写(|delta|>=100) 2
+
+
+===== https://www.nexplayground.com/games  +249 (11294->11543) =====
+[insert] OLD=''
+        NEW='[H3] Servin’ Up Some Manners\nA new ball kid is on the court, and he only has one request: say please and thank you. Meet Chip McBaldwin in the newest update.\n[H3] A Legendary Holiday\nKick off the holiday season with a special mini-update in Starri.\n'
+
+===== https://www.nexplayground.com/play-pass  +249 (17465->17714) =====
+[insert] OLD=''
+        NEW='[H3] Servin’ Up Some Manners\nA new ball kid is on the court, and he only has one request: say please and thank you. Meet Chip McBaldwin in the newest update.\n[H3] A Legendary Holiday\nKick off the holiday season with a special mini-update in Starri.\n'
